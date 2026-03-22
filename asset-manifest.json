@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/prect-zabanie/static/css/main.f855e6bc.css",
+    "main.js": "/prect-zabanie/static/js/main.4f4c7cf7.js",
+    "index.html": "/prect-zabanie/index.html",
+    "main.f855e6bc.css.map": "/prect-zabanie/static/css/main.f855e6bc.css.map",
+    "main.4f4c7cf7.js.map": "/prect-zabanie/static/js/main.4f4c7cf7.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.4f4c7cf7.js"
+  ]
+}
